@@ -4,16 +4,16 @@ Die Standardbenutzerverwaltung unter UNIX-artigen Betriebssystemen hat ein datei
 
 ### Die dateibasierte Variante besteht im Wesentlichen aus folgenden Dateien:
 
-_    /etc/passwd_
-    _/etc/shadow_
-    _/etc/group_
-    _/etc/gshadow_
+     /etc/passwd
+     /etc/shadow
+     /etc/group
+     /etc/gshadow
 
 Einzelheiten zum Aufbau der Dateien finden Sie in den entsprechenden Manpages des Bereichs 5.
 
 ### Zur Benutzerverwaltung stehen u.a. folgende Befehle/Hilfsprogramme zur Verfügung:
 
-_    * passwd (unterschiedliches Verhalten je nach Benutzertyp unter dem es ausgeführt wird)_
-    _* useradd, userdel, usermod_
-    _* groupadd, groupdel, groupmod_
-    _* chpasswd_
+     passwd (unterschiedliches Verhalten je nach Benutzertyp unter dem es ausgeführt wird)
+     useradd, userdel, usermod
+     groupadd, groupdel, groupmod
+     chpasswd
