@@ -1,4 +1,4 @@
-**### Aufgabe 1:**
+### **Aufgabe 1:**
 
 Um die Funktionsweise der Benutzerverwaltung kennen zu lernen, ist Ihre erste Aufgabe, einen "normalen" Benutzer (ähnlich dem Benutzer pi) anzulegen, ohne die o.g. Befehle (außer passwd) zu nutzen. Editieren Sie hierzu die entsprechenden Dateien und führen Sie ggf. weitere Schritte durch.
 
