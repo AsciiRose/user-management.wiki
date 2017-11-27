@@ -23,9 +23,9 @@ Arbeiten Sie die von "normalen" Benutzern, wie z.B. pi abweichenden Eigenschafte
 
 Erstellen Sie ein Skript, das automatisiert Benutzer anlegt und außerdem folgende Eigenschaften hat:
 
-    * Als Aufrufparameter können beleibig viele Benutzernamen angegeben werden.
-    * Die primäre Gruppe und die Loginshell werden per Variable konfiguriert.
-    * Das den Heimatverzeichnissen übergeordnete Verzeichnis wird per Variable konfiguriert.
-    * Die Namen der Heimatverzeichnisse entsprechen den Benutzernamen.
-    * Passwörter werden automatisch generiert (pwgen, ggf. installieren).
-    * Eine CSV-Datei mit Benutzernamen und den vergebenen Passwörtern wird erzeugt.
+* Als Aufrufparameter können beleibig viele Benutzernamen angegeben werden.
+* Die primäre Gruppe und die Loginshell werden per Variable konfiguriert.
+* Das den Heimatverzeichnissen übergeordnete Verzeichnis wird per Variable konfiguriert.
+* Die Namen der Heimatverzeichnisse entsprechen den Benutzernamen.
+* Passwörter werden automatisch generiert (pwgen, ggf. installieren).
+* Eine CSV-Datei mit Benutzernamen und den vergebenen Passwörtern wird erzeugt.
