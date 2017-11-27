@@ -13,13 +13,13 @@ Loginshell: /bin/bash
 
 Erstellen Sie ein elektronisches Dokument, in dem Sie jeden Schritt zusammen mit einer kurzen Erläuterung festhalten.
 
-**### Aufgabe 2:**
+### **Aufgabe 2:**
 
 Obwohl UNIX-artige Betriebssysteme nur zwei Arten von Benutzern unterscheiden - root und normale Benutzer - werden in der Literatur manchmal sogenannte Systembenutzer als weitere Nutzerart beschrieben. Auf Ihrem RaspberryPi fällt in diese Kategorie beispielsweise der Benutzer sshd.
 
 Arbeiten Sie die von "normalen" Benutzern, wie z.B. pi abweichenden Eigenschaften dieser sogenannten Systembenutzer heraus und begründen Sie diese kurz.
 
-**### Aufgabe 3:**
+### **Aufgabe 3:**
 
 Erstellen Sie ein Skript, das automatisiert Benutzer anlegt und außerdem folgende Eigenschaften hat:
 
