@@ -2,14 +2,14 @@
 
 Um die Funktionsweise der Benutzerverwaltung kennen zu lernen, ist Ihre erste Aufgabe, einen "normalen" Benutzer (ähnlich dem Benutzer pi) anzulegen, ohne die o.g. Befehle (außer passwd) zu nutzen. Editieren Sie hierzu die entsprechenden Dateien und führen Sie ggf. weitere Schritte durch.
 
-Der Benutzer soll folgende Eigenschaften haben:
+_Der Benutzer soll folgende Eigenschaften haben:_
 
-Benutzername: piuser
-Passwort: geheim
-primäre Gruppe: users (ggf. vorher anlegen)
-weitere Gruppen: www-data, audio
-Heimatverzeichnis: /home/piuser
-Loginshell: /bin/bash
+    Benutzername: piuser
+    Passwort: geheim
+    primäre Gruppe: users (ggf. vorher anlegen)
+    weitere Gruppen: www-data, audio
+    Heimatverzeichnis: /home/piuser
+    Loginshell: /bin/bash
 
 Erstellen Sie ein elektronisches Dokument, in dem Sie jeden Schritt zusammen mit einer kurzen Erläuterung festhalten.
 
