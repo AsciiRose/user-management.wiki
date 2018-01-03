@@ -1,57 +1,31 @@
 ## **Befehle**
-**$#** _Liefert Anzahl der Parameter_
-***
-**$?** _Liefert den letzten Exit-Code_
-***
-**chown** _Ändert Eigentum-Besitzer und Eigentum-Gruppe_
-***
-**chmod** _Ändert die Zugriffsrechte_
-***
-**cat** _Anzeigen von Dateiinhalten_
-***
-**cut** _Spricht spaltenweise Abschnitte in Textdateien an_
-***
-**export** _Exportiert die Variable_
-***
-**return** _Liefert zurück_
-***
-**exit** _Bricht ab_
-***
-**touch** _Erstellt leere Datei_
-***
-**mkdir** _Legt Verzeichnis an_
-***
-**sort** _Dateien Zeilenweise sortieren / Überprüfen ob Dateien sortiert sind_
-***
-**grep** _Durchsucht Dateien nach Textstücken_
-***
-**wc** _Zählt Wörter, Zeichen und Bytes in Textdateien_
-***
-**let** _Ermöglicht mit Variablen mathematisch zu operieren_
-
-***
+     $#     Liefert Anzahl der Parameter
+     $?     Liefert den letzten Exit-Code
+     chown  Ändert Eigentum-Besitzer und Eigentum-Gruppe
+     chmod  Ändert die Zugriffsrechte
+     cat    Anzeigen von Dateiinhalten
+     cut    Spricht spaltenweise Abschnitte in Textdateien an
+     export Exportiert die Variable
+     return Liefert zurück
+     exit   Bricht ab
+     touch  Erstellt leere Datei
+     mkdir  Legt Verzeichnis an
+     sort   Dateien Zeilenweise sortieren / Überprüfen ob Dateien sortiert sind
+     grep   Durchsucht Dateien nach Textstücken
+     wc     Zählt Wörter, Zeichen und Bytes in Textdateien
+     let    Ermöglicht mit Variablen mathematisch zu operieren
 
 ## **Ganzzahlvergleiche**
-**-lt** _Überprüft ob Zahl kleiner ist_
-***
-**-eq** _Überprüft ob Zahl gleich ist_
-***
-**-gt** _Überprüft ob Zahl größer ist_
-***
-**-ne** _Überprüft ob Zahl ungleich ist_
-
-***
+     -lt Überprüft ob Zahl kleiner ist
+     -eq Überprüft ob Zahl gleich ist
+     -gt Überprüft ob Zahl größer ist
+     -ne Überprüft ob Zahl ungleich ist
 
 ## **Bedingungen für Zeichenfolgen**
-**-z** _Länge der Zeichenfolge ist Null_
-***
-**-n** _Länge der Zeichenfolge ist ungleich Null_
-
-***
+     -z Länge der Zeichenfolge ist Null
+     -n Länge der Zeichenfolge ist ungleich Null
 
 ## **Dateitests**
-**-d** _Überprüft ob Datei existiert und ein Verzeichnis ist_
-***
-**-w** _Überprüft ob Datei existiert und beschreibbar ist_
-***
-**-p** _Überprüft ob Datei Existiert und eine Named Pipe ist_
+     -d Überprüft ob Datei existiert und ein Verzeichnis ist
+     -w Überprüft ob Datei existiert und beschreibbar ist
+     -p Überprüft ob Datei Existiert und eine Named Pipe ist
