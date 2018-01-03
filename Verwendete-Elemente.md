@@ -1,8 +1,8 @@
 ## **Befehle**
-$#	_Liefert Anzahl der Parameter_
-$?	_Liefert den letzten Exit-Code_
-chown	_Ändert Eigentum-Besitzer und Eigentum-Gruppe_
-chmod	_Ändert die Zugriffsrechte_
+* $#	_Liefert Anzahl der Parameter_
+* $?	_Liefert den letzten Exit-Code_
+* chown	_Ändert Eigentum-Besitzer und Eigentum-Gruppe_
+* chmod	_Ändert die Zugriffsrechte_
 cat	_Anzeigen von Dateiinhalten_
 cut	_Spricht spaltenweise Abschnitte in Textdateien an_
 export 	_Exportiert die Variable_
