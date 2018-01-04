@@ -15,11 +15,25 @@
      wc     Zählt Wörter, Zeichen und Bytes in Textdateien
      let    Ermöglicht mit Variablen mathematisch zu operieren
 
+# Tests
+
+Für Tests benutzen wir die bash-Funktion "Test". Diese kann folgendermassen aufgerufen werden: 
+
+`if test $foo -ne 23 ; then # Prüft, ob in $foo ein Wert ungleich 23 steht`
+
+Dies kann man auch kompakter schreiben
+
+`if [ $foo -ne 23 ]; then`
+
 ## **Ganzzahlvergleiche**
      -lt Überprüft ob Zahl kleiner ist
      -eq Überprüft ob Zahl gleich ist
      -gt Überprüft ob Zahl größer ist
      -ne Überprüft ob Zahl ungleich ist
+
+### Beispiel: 
+
+`if [ ] ... `
 
 ## **Bedingungen für Zeichenfolgen**
      -z Länge der Zeichenfolge ist Null
